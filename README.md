@@ -11,7 +11,7 @@ Prerequisite: [Hermes Agent](https://hermes-agent.nousresearch.com) installed an
 ### 1. Install Tether
 
 ```bash
-git clone https://github.com/wjmssq5hxm-cyber/tether.git
+git clone https://github.com/blackwoods-collective/tether.git
 cd tether
 python3 install.py
 ```
