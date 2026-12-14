@@ -1,0 +1,9 @@
+{
+  "hostname": "hub-box",
+  "node_id": "hub-box",
+  "role": "hub",
+  "os": "Linux x86_64",
+  "gateway_owner": true,
+  "peers": ["roaming-laptop"],
+  "peer_ssh": "laptop"
+}

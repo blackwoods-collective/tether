@@ -1,0 +1,13 @@
+name: tether-boot
+label: Tether First-Turn Boot
+kind: standalone
+version: 1.0.0
+author: Tether
+description: >
+  Injects a strictly budgeted (<9,200 char) first-turn vault slice (Right now, Key facts,
+  Voice skim, latest Diary entry, unread overnight reflection, and optional node.json identity)
+  on the first turn after /new.
+requires_hermes: ">=0.21.5"
+provides_tools: []
+provides_hooks:
+  - pre_llm_call

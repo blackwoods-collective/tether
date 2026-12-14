@@ -1,0 +1,8 @@
+.DS_Store
+Thumbs.db
+~$*
+*.bak
+*.tmp
+*.sync-conflict-*
+.obsidian/workspace*.json
+Reflections/_work/

@@ -1,0 +1,14 @@
+name: tether-recall
+label: Tether Vault Recall
+kind: standalone
+version: 2.0.0
+author: Tether
+description: >
+  Hybrid semantic + BM25 search over a local Tether Markdown vault (and optional Hermes
+  session store) with a persistent warm ONNX worker for sub-50ms queries, line-level
+  citations, tiered filtering, and incremental index rebuilds.
+requires_hermes: ">=0.21.5"
+provides_tools:
+  - vault_recall
+  - vault_recall_rebuild
+provides_hooks: []
